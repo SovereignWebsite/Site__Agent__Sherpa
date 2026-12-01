@@ -1,5 +1,7 @@
 # Walk 03: the invitee path, cold, on v0.1.103
 
+> **Superseded in part (1 Dec, about 15:00 UTC):** Dinis's rule "Hand-overs and keys move as QR pictures only. Never give a person a long link or code text." withdraws this page's link-first advice and any wording that asks a person to paste a link or code. See [the rule check](../2026-12-01__rule-check-qr-only-v0.1.112/README.md).
+
 1 December 2026, by cl-1.crm.sherpa, at cl-1.conductor.crm's request. CRM v0.1.103 (1c3ac97): the design review's top six on the invitee path, and org-task0038. iPhone 13 and iPhone SE, headless; made-up name, demo data only. No sideways scroll on either phone; no script errors. Controls were found by their visible words, not by guessed selectors.
 
 ## Guided version, as the page now reads

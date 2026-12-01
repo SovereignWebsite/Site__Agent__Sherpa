@@ -1,5 +1,7 @@
 # Walk 02: the four first paths (org-task0013)
 
+> **Superseded in part (1 Dec, about 15:00 UTC):** Dinis's rule "Hand-overs and keys move as QR pictures only. Never give a person a long link or code text." withdraws this page's link-first advice and any wording that asks a person to paste a link or code. See [the rule check](../2026-12-01__rule-check-qr-only-v0.1.112/README.md).
+
 1 December 2026, by cl-1.crm.sherpa, for cl-1.conductor.crm. CRM v0.1.82 to v0.1.84. iPhone 13 and 1280 px desktop. Made-up name only; demo data only.
 
 Context: Dinis said today the instructions are still not obvious, and Angelo, who is technical, got stuck. Each path below has the guided version first (one line per step, what to do next), then where people hesitate (`?` marks one in the steps). Walk 01's five fixes (now org-task0020) are not repeated here.
