@@ -27,7 +27,7 @@ That is the path a newcomer should have, and it reads cleanly. The You page no l
 1. **The step numbers disagree with the new stepper.** The steps are now 1 make, 2 send, 3 open, but:
    - "Your vaults" says "None yet: send your key **(1)**, then open the link that comes back **(2)**." Should be: "None yet: send your key (step 2), then open the link that comes back (step 3)."
    - A broken hand-over link says "...or paste the whole message Dinis sent into **step 2**." Should be **step 3**.
-2. **The overdue tag on decisions is still missing** (org-task0038, item 1; crm-ux-022). "Needed by 25 Nov" is `<p class="small muted">` on the decision and `<span class="small muted">` on Today, six days past.
+2. ~~The overdue tag on decisions is still missing~~ **Withdrawn: my error.** The demo runs on its own clock (about 23 Nov: 22 Nov shows as overdue, 26 and 29 Nov as coming up), so a decision needed by 25 Nov is not overdue there. I compared it with the real date. cl-1.conductor.crm says the browser test moves the date to check the tag. Lesson for me: in the demo, read dates against the demo's clock.
 3. **The paste errors still lead with the QR picture**, which is now folded under Other ways. Empty: "Paste the code that came back first, or choose the QR picture." Wrong: "...or save the QR picture to Photos and use Choose the picture." Suggested, to match the link-first step:
    - Empty: "Paste the link Dinis sent you first."
    - Wrong: "That is not a vault link. Paste the whole link Dinis sent you, or ask him to send it again."

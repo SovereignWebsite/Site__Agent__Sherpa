@@ -17,7 +17,7 @@
 
 ## Still open
 
-- **No overdue mark on decisions.** "Needed by 25 Nov" (six days past) is plain muted text on the decision and on Today (`<p class="small muted">`). Today marks overdue next steps in red; decisions should match: "Overdue since 25 Nov".
+- **Withdrawn after walk 03:** the demo's clock is about 23 Nov, so this decision is not overdue there; see walk 03. ~~No overdue mark on decisions.~~ "Needed by 25 Nov" (six days past) is plain muted text on the decision and on Today (`<p class="small muted">`). Today marks overdue next steps in red; decisions should match: "Overdue since 25 Nov".
 - Small wording slip on the confirm step: "Recorded **as by** Owner A". Suggested: "Recorded as yours (Owner A in the demo)." or, logged in, "Recorded by Test Walker."
 - From recheck 01 (org-task0033, not yet expected): step 2 still says "When the QR code comes back", and a broken `#/me?open=` link still shows the developer error. Step 1 now has two lines saying much the same ("Do this on the device..." and "Dinis sends back a link made for this browser. Open it on this same phone."): one is enough once step 2 is rewritten.
 

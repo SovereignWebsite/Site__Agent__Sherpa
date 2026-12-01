@@ -51,7 +51,7 @@ Guided version:
 Hesitations:
 
 - `?` Nothing on the Lead board says Example Security has a question waiting: its row shows "New · Owner B · Draft waiting". Nor does Today. A reader told "answer a decision" cannot find one without being told the company. Suggested: a "Question for you" badge on the board row and a "Decisions" line on Today.
-- `?` The question says "Needed by 25 Nov", six days past, with no overdue mark (Today marks overdue next steps in red; decisions should match).
+- `?` (Withdrawn after walk 03: the demo's clock is about 23 Nov, so this is not overdue there.) ~~The question says "Needed by 25 Nov", six days past, with no overdue mark (Today marks overdue next steps in red; decisions should match).
 - `?` The note box sits **below** the answer buttons, but tapping an answer goes straight to the confirm step, and the written answer has no note field. A reader who wanted to add a note has lost the chance. Move the note above the buttons, or onto the confirm step.
 - `?` The confirm step is two raw JSON files (`crm/decisions/o03.json`, `crm/leads/o03.json`). A non-technical reader sees code and freezes. Suggested: a plain summary first, files folded under "Show the files":
   > **You answered: Yes, offer the pilot.** Owner B sends the pilot terms this week. The lead moves from New to Won. [Write it] [Cancel]
