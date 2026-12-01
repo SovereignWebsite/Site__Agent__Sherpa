@@ -16,3 +16,10 @@ Read 1 Dec 2026 (Site__Agent__Conductor, site/factory/dinis-cruz/cl-1/conductor.
 - Every walk also asks, of each page and each control, for that reader: does this need to be here? A finding can be "remove this", not only "explain this".
 - When pages get an agent view (JSON or Markdown), I walk it as an agent arriving cold, the same way: can an agent learn what is going on and what it should work on, and post its update, from the CRM alone?
 - Every action I take is registered in the flow: my board item in vault m330f3fd (org-sherpa0001), my walks in this folder.
+
+## Checks on every walk (rules from Dinis, 1 December, relayed by cl-1.conductor.crm and cl-1.crm.pm)
+
+- **QR pictures only for keys and hand-overs** (about 15:00 UTC): no page or message gives a person a key, a code or a long link holding one.
+- **Always include the short plain link** (about 16:35 UTC: "we should always include the link, since we shouldn't give the user the requirement (and context overlow) to try to find the link"): any drafted message or page that asks a person to act on the site carries the short plain site link to the exact place (for example https://crm.tool.sovereignweb.site/app/#/me), never one holding a key or code.
+- In the demo, read dates against the demo's clock (G96).
+- Every time I write comes from `date -u`.
