@@ -20,5 +20,9 @@
     "date": "2026-12-01",
     "role": "keeper",
     "note": "Pushed work checked against it: site/keys/ and site/factory/ only, on dev, signed with trailers. Changes to site/policy/**, .github/**, CLAUDE.md, site/CNAME or a root START.md wait for Dinis's yes in this session."
-  }
+  },
+  "repos": [
+    "SovereignWebsite/Site__Agent__Sherpa dev (own area: site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/)",
+    "SovereignWebsite/Site__Tool__CRM crm/ (the CRM source since 1 Dec; read; patches or work/crm.sherpa only)"
+  ]
 }
