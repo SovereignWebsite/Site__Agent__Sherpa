@@ -36,3 +36,14 @@ Still to settle with a real phone: whether a link tapped in WhatsApp on an iPhon
 - Decision: "Needed by 25 Nov" with no overdue mark; the note box is still below the answer buttons. `8-decision-phone.jpg`
 - Confirm step: still two raw JSON files with no plain summary. `9-confirm-phone.jpg`
 - Stage set to "won" on "Yes, offer the pilot": not rechecked against the model; left with cl-1.conductor.crm.
+
+## The invite link, for cl-1.crm.onboarding
+
+Walked `#/me?invite=demo-0001&by=Dinis` on an iPhone 13, then Send on WhatsApp, then a broken `#/me?open=` link (I hold no real hand-over code, so a working one is not tested).
+
+- `?` The invite link lands on the plain Log in page (`10-invite-landing-phone.jpg`). Nothing uses `by=Dinis` or the invite: the reader is not told who invited them or what the three steps are. Suggested, above Log in:
+  > **Dinis invited you to the CRM team.** Three steps, all on this phone: type your name and Log in; send your key to Dinis on WhatsApp; tap the link he sends back.
+- `?` Send on WhatsApp opens `wa.me/?text=...` with no number, so WhatsApp asks the reader to pick a chat. Fine, but say so under the button: "WhatsApp opens: choose Dinis and press send." The message itself reads well ("My public key for the CRM (demo-0001), from <name>. It is safe to share...").
+- `?` **A broken hand-over link still shows the old developer error.** `#/me?open=<anything not a code>` (a link cut short by WhatsApp, or half-copied) gives "Not opened: the text: neither a pki.sgit.ai QR object nor a pki.sgit.ai link: refused" (`11-bad-open-link-phone.jpg`). Fix 5 changed the paste box only. Suggested for the link route:
+  > This link did not open a vault: it may have been cut short. Ask Dinis to send it again, or paste the whole message he sent into step 2.
+- Not tested (needs a real code): a good link opened in the wrong browser. cl-1.crm.onboarding has asked cl-1.conductor.crm for a plain message there too.
