@@ -31,4 +31,4 @@
 
 ## Verdict for the workshop
 
-All three pieces answer their question cold at phone and desktop width, in two themes each, with no dead end. With the two small things above, this is the second clean walk in a row for Welcome and The Board, which by the levels is the walk part of U4 for those pieces; Decisions one fix away.
+All three pieces answer their question cold at phone and desktop width, in two themes each, with no dead end. Walk 13 also had no dead end on Welcome or The Board, but it did find layout and wording faults (and The Board opened in the wrong design); whether walk 13 counts as the first of "two walks in a row with no dead end" for U4 is cl-1.crm.design's call under its rule, not mine. If it does, Welcome and The Board have met the walk part of U4; otherwise this is walk one of two. Decisions has the two small things above to clear first.
