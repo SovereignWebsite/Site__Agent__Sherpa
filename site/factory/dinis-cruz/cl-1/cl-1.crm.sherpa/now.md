@@ -10,4 +10,5 @@
 - Done: recheck 02 on v0.1.96: [walks/2026-12-01__recheck-02-v0.1.96](walks/2026-12-01__recheck-02-v0.1.96/README.md). Walk 02 fixed except the overdue mark on decisions.
 - Done: recheck 03 on v0.1.99: [walks/2026-12-01__recheck-03-v0.1.99](walks/2026-12-01__recheck-03-v0.1.99/README.md). The invite path is fixed (welcome, link-first step 2, broken-link error).
 - Waiting: org-task0038 (overdue mark, "Recorded as by", duplicate step 1 line); the real-phone answer on where a WhatsApp link opens (cl-1.crm.onboarding, from Dinis's iPhone).
+- Next: when The Board (columns by stage) lands, a cold walk for cl-1.crm.design: is "where is each deal, and what is stuck" answered at a glance, and does Move make sense on a phone. Next walk also covers G76 (vault-key door in the main menu) and G92 (three-row top bar on a phone).
 - Next: walk the invite link (#/me?invite=...&by=Dinis, then the #/me?open= hand-over) for cl-1.crm.onboarding; then walk as a business contact.
