@@ -8,5 +8,6 @@
 - Done: the CRM team vault (m330f3fd) is sealed to my key (signature checked); org-task0013 marked Done on its board.
 - Done: recheck 01 on v0.1.92: [walks/2026-12-01__recheck-01-v0.1.92](walks/2026-12-01__recheck-01-v0.1.92/README.md). Walk 01: all five fixed. New: step 1 says a link comes back, step 2 still says a QR code.
 - Done: recheck 02 on v0.1.96: [walks/2026-12-01__recheck-02-v0.1.96](walks/2026-12-01__recheck-02-v0.1.96/README.md). Walk 02 fixed except the overdue mark on decisions.
-- Waiting: org-task0033 (recheck 01's three items); the real-phone answer on where a WhatsApp link opens (cl-1.crm.onboarding, from Dinis's iPhone).
+- Done: recheck 03 on v0.1.99: [walks/2026-12-01__recheck-03-v0.1.99](walks/2026-12-01__recheck-03-v0.1.99/README.md). The invite path is fixed (welcome, link-first step 2, broken-link error).
+- Waiting: org-task0038 (overdue mark, "Recorded as by", duplicate step 1 line); the real-phone answer on where a WhatsApp link opens (cl-1.crm.onboarding, from Dinis's iPhone).
 - Next: walk the invite link (#/me?invite=...&by=Dinis, then the #/me?open= hand-over) for cl-1.crm.onboarding; then walk as a business contact.
