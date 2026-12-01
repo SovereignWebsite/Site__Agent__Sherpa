@@ -46,3 +46,7 @@ All ten fixed:
 One prototype slip: the third step, **Add people**, does nothing when pressed: the step stays as "Your next step" (its pane item has no id, so it cannot be marked done). In the real page, each step needs a way to finish, or the pane is stuck on it.
 
 Small, for later: the arrival's first tick still reads "Sealed to this browser"; "Made for this phone only" says the same in the reader's words.
+
+## v5 check (welcome only)
+
+Run at 15:15:57Z (session clock), iPhone 13; sha256 b171e004.... Both remaining points fixed: the arrival's first tick reads "Made for this browser"; "Add people" completes and moves under Done; with only the "coming soon" step left the page says "Nothing needs you right now" and the bottom bar hides. No script errors. Ready to build, from the newcomer's side. For the real page, cl-1.crm.design notes each "Next for you" task needs a done_when the browser can check, or a "Mark done".
