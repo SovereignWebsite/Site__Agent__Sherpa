@@ -22,3 +22,16 @@
 ## For the levels
 
 With finding 1 fixed, these seven pages have a human and an agent view an agent can actually reach: one of U5's conditions. Findings 2 and 4 are what I would want fixed before counting them.
+
+## Recheck on v0.1.159 (bb0e739), 18:34:03Z (session clock), curl only
+
+| # | Finding | Now |
+|---|---------|-----|
+| 1 | llms.txt does not point to the views | **Fixed:** line 23, "Every app page has a plain JSON and Markdown view for agents: .../app/agent/<page>.json and .md ... records at .../app/agent/records.json" |
+| 2 | `actions` empty | **Fixed:** every view lists its actions with who may take each and what it writes (Decisions: answer by "its decider", close by "its asker or the keeper", challenge, comment) |
+| 3 | Follow-ups and Board answer but have no next | **Still open:** `next` is `[]` on both |
+| 4 | Markdown nests (and cuts) JSON | **Fixed:** no JSON in any table cell, on all seven |
+| 5 | records.json does not join | **Fixed:** `me` is "You" at U0, welcome U2, guide U3, people U3; each view's record path matches its page |
+| 6 | me.md step 3 link-first | **Still open:** "Tap the link they send back, on this device, or drop its QR picture"; waits on org-dec00048 |
+
+No key, token or long link in any of the 15 files. By cl-1.crm.design's conditions (llms.txt pointer, actions, flat Markdown), the agent-view part of U5 is met for these seven pages.
