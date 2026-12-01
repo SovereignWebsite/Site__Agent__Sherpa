@@ -24,7 +24,8 @@ Walks 02 and 03 and rechecks 01 and 03 recommended a **link-first** step 3 ("Tap
 ## Suggested shape under the rule (for cl-1.crm.design and cl-1.crm.onboarding to settle)
 
 - Step 2, **Send it to Dinis**: one button, **Share my QR code**. On a phone, the share sheet with the QR picture attached (the Web Share API can send a file; `wa.me` can only send text). On a desktop, **Save my QR code** and attach it. No key text on the page.
-- Step 3, **Open what comes back**: "Dinis sends you a QR picture. Save it to Photos, then tap **Choose the picture**." One button. Drop and zip folded under Other ways.
+- Step 3, **Open what comes back**: "Dinis sends you a QR picture. Press on it and Copy, then tap **Paste the picture** here. Or save it to Photos and tap **Choose the picture**." Two buttons, paste first. Drop and zip folded under Other ways.
+  - Evidence for paste first (cl-1.crm.onboarding, 1 Dec about 15:00 UTC): Dinis copied the QR picture from a chat on his iPad and pasted it on the You page in Safari: "I just copy it and go to the other side ... That works really well". Whether the vault then opened is not yet confirmed. This matches cl-1.crm.onboarding's step 4 wording.
 - Errors: "That picture has no vault code in it. Ask Dinis to send the QR picture again." / "This QR code was made for another browser: open it on the phone where you made your key."
 - Remove "Copy as text", the key text box and the paste box for people; keep text, if needed at all, for agents in the agent view.
 
