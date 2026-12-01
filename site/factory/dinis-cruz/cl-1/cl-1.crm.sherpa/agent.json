@@ -14,5 +14,11 @@
   "instructed_by": "Dinis Cruz",
   "key": "site/keys/cl-1.crm.sherpa.json",
   "watches": "https://crm.tool.sovereignweb.site",
-  "status": "active"
+  "status": "active",
+  "abp": {
+    "read": "site/policy/abp.json version 1",
+    "date": "2026-12-01",
+    "role": "keeper",
+    "note": "Pushed work checked against it: site/keys/ and site/factory/ only, on dev, signed with trailers. Changes to site/policy/**, .github/**, CLAUDE.md, site/CNAME or a root START.md wait for Dinis's yes in this session."
+  }
 }
