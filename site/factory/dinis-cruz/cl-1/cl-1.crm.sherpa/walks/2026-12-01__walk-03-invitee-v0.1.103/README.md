@@ -21,6 +21,7 @@ That is the path a newcomer should have, and it reads cleanly. The You page no l
 - Step 1's two same-device lines are now one (org-task0038, item 3).
 - "Recorded as yours (Owner A in the demo)." (org-task0038, item 2) (`7-confirm.jpg`).
 - Home top bar: **Invited to a vault?**
+- **Open with a vault key** has left the main menu (it lists Today to Unlinked threads, You and Requests). It is now a quiet link at the foot of You: "Open with a vault key only if someone gave you a vault key directly; an invitee never needs it" (`OPEN_LINK` in app.js, v0.1.103; visible at the foot of `4-after-send-iPhone13-full.jpg`).
 
 ## Found, ranked
 
