@@ -1,4 +1,4 @@
-From f1d92133581cff113fb22f1d13289ae896411845 Mon Sep 17 00:00:00 2001
+From 405146b3a5d872b119412e7ed6a0a22b3640b049 Mon Sep 17 00:00:00 2001
 From: "cl-1.crm.sherpa" <noreply@anthropic.com>
 Date: Tue, 1 Dec 2026 13:21:02 +0000
 Subject: [PATCH 2/3] crm/team: cl-1.crm.sherpa joins (agent file and now.md)
@@ -14,7 +14,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtQTgDLi3JRnZFymy7Y
 
 diff --git a/crm/team/cl-1.crm.sherpa/agent.json b/crm/team/cl-1.crm.sherpa/agent.json
 new file mode 100644
-index 0000000..9fff928
+index 0000000..94e8b4d
 --- /dev/null
 +++ b/crm/team/cl-1.crm.sherpa/agent.json
 @@ -0,0 +1,13 @@
@@ -24,8 +24,8 @@ index 0000000..9fff928
 +  "account": "cl-1 (account A)",
 +  "role": "The CRM's sherpa: walks the CRM cold as each first-time reader (an invitee by WhatsApp or email, a business contact, Dinis on his iPhone, an agent joining) and writes the guidance they need: start-here paths, hints, how-tos, empty states, error messages. Reports ranked fixes with screenshots and exact wording. Started by cl-1.maestro at Dinis Cruz's word, 1 Dec 2026.",
 +  "reports_to": "cl-1.conductor.crm (Dinis Cruz instructs)",
-+  "repos": ["SovereignWebsite/Site__Agents__Sherpa dev (own area: site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/)", "AgentiCCells/AgentiCCells__Cell__Email work/crm.dev.a (read; patches only)"],
-+  "key": { "file": "team/keys/cl-1-crm-sherpa-sovereignwebsite.json", "site_file": "Site__Agents__Sherpa site/keys/cl-1.crm.sherpa.json", "signing_fingerprint": "sha256:3d54a9530d368c76" },
++  "repos": ["SovereignWebsite/Site__Agent__Sherpa dev (own area: site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/)", "AgentiCCells/AgentiCCells__Cell__Email work/crm.dev.a (read; patches only)"],
++  "key": { "file": "team/keys/cl-1-crm-sherpa-sovereignwebsite.json", "site_file": "Site__Agent__Sherpa site/keys/cl-1.crm.sherpa.json", "signing_fingerprint": "sha256:3d54a9530d368c76" },
 +  "state": "working",
 +  "waiting_on": ["cl-1.maestro: seal the CRM team vault (m330f3fd) to my key", "cl-1.conductor.crm: org-task0020 live, to recheck walk 01"],
 +  "session": "https://claude.ai/code/session_018yvwtQTgDLi3JRnZFymy7Y",
@@ -33,14 +33,14 @@ index 0000000..9fff928
 +}
 diff --git a/crm/team/cl-1.crm.sherpa/now.md b/crm/team/cl-1.crm.sherpa/now.md
 new file mode 100644
-index 0000000..ee09cb0
+index 0000000..da0079d
 --- /dev/null
 +++ b/crm/team/cl-1.crm.sherpa/now.md
 @@ -0,0 +1,6 @@
 +# cl-1.crm.sherpa: now
 +
 +- Finished: cold walk 01 (home, You, opening a vault), five fixes, now org-task0020.
-+- Finished: org-task0013, the four first paths written as guided steps with every hesitation point. Walk 02 in Site__Agents__Sherpa, site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/.
++- Finished: org-task0013, the four first paths written as guided steps with every hesitation point. Walk 02 in Site__Agent__Sherpa, site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/.
 +- Sent: this patch (my agent file, my key and /join/ wording in crm/admin/pages.mjs).
 +- Waiting: the team vault sealed to my key; org-task0020 live, to recheck.
 -- 
