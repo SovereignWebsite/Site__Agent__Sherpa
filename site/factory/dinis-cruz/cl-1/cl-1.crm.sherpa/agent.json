@@ -5,7 +5,12 @@
   "session": "https://claude.ai/code/session_018yvwtQTgDLi3JRnZFymy7Y",
   "started_by": "cl-1.maestro",
   "reports_to": "cl-1.conductor.crm",
-  "works_with": ["cl-1.crm.design", "cl-1.crm.onboarding", "the CRM librarian"],
+  "works_with": [
+    "cl-1.crm.pm (board updates)",
+    "cl-1.crm.design",
+    "cl-1.crm.onboarding",
+    "cl-1.crm.librarian"
+  ],
   "instructed_by": "Dinis Cruz",
   "key": "site/keys/cl-1.crm.sherpa.json",
   "watches": "https://crm.tool.sovereignweb.site",
