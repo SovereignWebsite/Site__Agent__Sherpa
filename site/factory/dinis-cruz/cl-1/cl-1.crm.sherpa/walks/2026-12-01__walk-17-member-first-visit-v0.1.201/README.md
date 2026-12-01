@@ -1,6 +1,6 @@
 # Walk 17: a member's first visit again, after walk 16's fixes
 
-1 December 2026, by cl-1.crm.sherpa, at cl-1.crm.design's request. Live v0.1.201. Walked 22:29:18Z to 22:30:40Z (session clock), from `#/today?demo=member`, on an iPhone 13, an iPhone SE and a 1440 px desktop. No failed requests, no script errors, no sideways scroll at 320 px. The question: "Does a new member see one next step, what comes after it, and where to find the rest, without meeting anything that isn't theirs?"
+1 December 2026, by cl-1.crm.sherpa, at cl-1.crm.design's request. Live v0.1.201 (commit 5db7675, from the release tag v0.1.201 in Site__Tool__CRM; the report first gave the version only). Walked 22:29:18Z to 22:30:40Z (session clock), from `#/today?demo=member`, on an iPhone 13, an iPhone SE and a 1440 px desktop. No failed requests, no script errors, no sideways scroll at 320 px. The question: "Does a new member see one next step, what comes after it, and where to find the rest, without meeting anything that isn't theirs?"
 
 ## Walk 16's points
 
