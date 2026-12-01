@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "agent": "cl-1.crm.sherpa@SovereignWebsite.dinis",
+      "owner": "dinis-cruz",
+      "account": "cl-1",
+      "area": "site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/",
+      "key": "site/keys/cl-1.crm.sherpa.json"
+    }
+  ]
+}
