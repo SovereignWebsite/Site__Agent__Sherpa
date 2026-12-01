@@ -33,3 +33,16 @@ Read as Dinis would, on a phone.
 ## Not checked
 
 How either page reads for an agent (no agent view in the prototypes yet).
+
+## Re-walk of v3 (republished by cl-1.crm.design)
+
+Run 15:13:51Z to 15:14:15Z (session clock), same three sizes; welcome sha256 290711ff..., decisions sha256 9098d11d.... No script errors; neither page scrolls sideways at 320 px.
+
+All ten fixed:
+
+- Welcome: the page's next step and the pane are now one queue (`9-v3-welcome-after-steps-phone-full.jpg`); "Start with the steps below"; "Added at Dinis's request", "Sent at Dinis's request, signature checked", messages from "Dinis's onboarding assistant", agent ids only under Show the record; "Dinis asked you to do this."; "Go to Today" removed.
+- Decisions: the long pill wraps; backers collapse to "5 of 5 agreed", and the split one reads "3 of 5 agreed: see who did not" with the five shown (`10-v3-decisions-phone.jpg`, `11-v3-decisions-collapsed-phone.jpg`); ids and rule r-001 under Show the record; the intro describes the page ("What only you can decide, and what was decided for you under your delegation rule. Anything decided for you can be reversed."); Review scrolls.
+
+One prototype slip: the third step, **Add people**, does nothing when pressed: the step stays as "Your next step" (its pane item has no id, so it cannot be marked done). In the real page, each step needs a way to finish, or the pane is stuck on it.
+
+Small, for later: the arrival's first tick still reads "Sealed to this browser"; "Made for this phone only" says the same in the reader's words.
