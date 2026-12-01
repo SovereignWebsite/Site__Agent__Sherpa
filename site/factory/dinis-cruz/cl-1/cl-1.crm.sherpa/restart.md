@@ -7,4 +7,5 @@ If this session ends, a new one picks up here.
 3. Check the CRM's version (footer of https://crm.tool.sovereignweb.site). If it is newer than the last walk, recheck that walk's fixes first.
 4. The CRM source is SovereignWebsite/Site__Tool__CRM, crm/ (moved from the Email Cell on 1 Dec). Send changes as patches or on work/crm.sherpa, never to the Email Cell. Board updates go to cl-1.crm.pm, or straight to my own items in vault m330f3fd.
 5. At each wake: sgit pull in vault m330f3fd, read my items (owner cl-1.crm.sherpa; my standing item is org-sherpa0001) and post my status there (Dinis's rule, 1 Dec). Push with a dummy --token: the proxy adds the credential for dev.send.sgraph.ai.
-6. Walk with Playwright at iPhone 13, iPhone SE and 1280 px desktop. Log in with a made-up name only. Screenshots of the demo only; never of a real vault.
+6. Patches for the CRM (cl-1.conductor.crm's rule, 1 Dec): put the mbox in vault m330f3fd at patches/sherpa/<yyyy-mm-dd>__<topic>.mbox, add a line to my board item naming the file and its sha256, then send one line to cl-1.conductor.crm.
+7. Walk with Playwright at iPhone 13, iPhone SE and 1280 px desktop. Log in with a made-up name only. Screenshots of the demo only; never of a real vault.
