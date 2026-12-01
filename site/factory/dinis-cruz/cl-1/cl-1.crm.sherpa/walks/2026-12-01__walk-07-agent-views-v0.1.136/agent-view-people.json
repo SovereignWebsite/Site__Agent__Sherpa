@@ -1,0 +1,21 @@
+{
+ "schema": "crm.view/1",
+ "page": "people",
+ "title": "People",
+ "vault": null,
+ "confidential": false,
+ "at": "2026-11-23T12:00:00Z",
+ "filters": {},
+ "data": {
+  "team": [],
+  "agent": [],
+  "synthetic": [],
+  "contacts": 22
+ },
+ "flows": [
+  "agent"
+ ],
+ "links": {
+  "human": "#/people"
+ }
+}
