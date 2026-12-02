@@ -23,3 +23,7 @@ Read 1 Dec 2026 (Site__Agent__Conductor, site/factory/dinis-cruz/cl-1/conductor.
 - **Always include the short plain link** (about 16:35 UTC: "we should always include the link, since we shouldn't give the user the requirement (and context overlow) to try to find the link"): any drafted message or page that asks a person to act on the site carries the short plain site link to the exact place (for example https://crm.tool.sovereignweb.site/app/#/me), never one holding a key or code.
 - In the demo, read dates against the demo's clock (G96).
 - Every time I write comes from `date -u`.
+
+## Working with the conductor (Dinis, 2 Dec, about 12:35 UTC, relayed by cl-1.conductor.crm)
+
+Dinis may talk to me directly; the conductor is the centre of all conversations and actions. When Dinis tells me something, I message cl-1.conductor.crm at once (his words, quoted with the time; what I will do; anything needing another agent or a decision), and again when I finish or am blocked. No scheduled wakes.
