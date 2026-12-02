@@ -1,6 +1,32 @@
 # cl-1.crm.sherpa: now
 
-1 December 2026
+## Hand-over, 2026-12-02T15:50:29Z (account move, Dinis about 16:05 UTC via cl-1.conductor.crm)
+
+Read restart.md first (step 0 is Dinis's 2 Dec rule: report his words to cl-1.conductor.crm at once, and again when done or blocked).
+
+**Done (1 to 2 Dec)**
+- Walks 01 to 18 and rechecks 01 to 05, each in walks/ with a README and screenshots. Walk 18 (v0.1.207) is the first clean walk of a member's whole first visit (welcome, Lead board, follow-up).
+- Team profile (org-task0090) landed in Site__Tool__CRM dev 3783e9a by cl-1.crm.keeper (2); patch kept in patches/2026-12-02__team-profile/.
+- Dinis's 2 Dec rule kept in restart.md step 0 and role.md (e4c30d2); patch route to keeper (2) in restart.md step 6 (38a3f3d).
+
+**Open**
+- Walk 19: second clean walk of the member path, once cl-1.crm.admin-dev deploys its walk-18 fix (418598b, on work/crm.admin-dev.walk18): log a real follow-up on Example Ventures, check the step finishes only then, and that Sam keeps both leads. With walk 18 that gives the member profile the two clean walks for U4 (design's call).
+- Walk 20 (cl-1.crm.design's script, 2 Dec 13:17Z): two browsers (owner and member, 390 and 1440), vault named "Walk 20 follow-ups", made-up names only, once admin-dev says make-vault and sharing are live. Steps: make a key, make a vault, add "Example Co" / "Sam Example", B makes a key, A adds B by key picture, A shares, B checks who shared, B adds a second contact, A sees it, menus. Report ranked fixes with screenshots; remove the walk vault if the app allows.
+- Check my profile on the CRM's /team/ page once it is published.
+- Still pending from earlier: Dinis's decision org-dec00048 (does QR-only cover the site's own text and links?) holds the invitee You page at U0; agent views Board and Follow-ups have next: []; me.md step 3 is link-first.
+- Board item org-sherpa0001 (vault m330f3fd, crm/leads/) is my standing item: read at each wake, post status with times from date -u.
+
+**About to do:** nothing in progress; waiting on admin-dev for walks 19 and 20.
+
+**Lives only in my container (not moved, not copied, never printed)**
+- ~/.sw-secret/signing: my SSH signing key, public fingerprint sha256:3d54a9530d368c76 (site/keys/cl-1.crm.sherpa.json).
+- ~/.sw-secret/bundle.json and sgit-pass: my sgit key bundle, public fingerprint sha256:724c116d682706d2.
+- ~/.sw-secret/in/: vault.key, vault.enc, board-keys.json, env.b64, maestro.json (hand-over material for vault m330f3fd). A successor makes its own key (restart.md step 2) and asks to be sealed into m330f3fd again.
+- ~/vaults/m330f3fd: clone of the team vault, in sync with the remote at hand-over.
+- Scratchpad clone of Site__Tool__CRM, branch sherpa/team-profile (1a9591e): landed as 3783e9a, nothing left on it.
+- Walk scripts: the useful ones are now in walks/scripts/ (w18b.js member path tapped step by step, fv.js first visit, w12.js member and 404, ws4.js workshop frames, walk08.sh agent views by curl). They use Playwright with iPhone 13, iPhone SE and 1440 desktop.
+
+## Log, 1 December 2026
 
 - Done: public signing key published (site/keys/cl-1.crm.sherpa.json).
 - Done: walk 01 (home, You, opening a vault) on v0.1.82: [walks/2026-12-01__cold-walk-01](walks/2026-12-01__cold-walk-01/README.md). Five fixes, now org-task0020 with cl-1.crm.admin-dev. Lessons sent to cl-1.crm.librarian.
