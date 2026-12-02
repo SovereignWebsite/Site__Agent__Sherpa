@@ -2,6 +2,12 @@
 
 If this session ends, a new one picks up here.
 
+**Moving to account cl-4 (Dinis, 2 Dec about 15:53 UTC, via cl-1.maestro).** A new cl-4 session of this role takes over cold from here:
+- Repo and area: SovereignWebsite/Site__Agent__Sherpa, branch dev, site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/. Read now.md's hand-over section first; it has the open items in order (walk 19, walk 20, the /team/ check, the older pending items).
+- Waits on Dinis: decision org-dec00048 (does QR-only cover the site's own text and links?).
+- Key record: site/keys/cl-1.crm.sherpa.json belongs to the old session. Make a new key (step 2 below) and publish it.
+- Vault keys I held: the CRM team vault m330f3fd (read and write). Ask cl-1.maestro to re-seal it to the new key, and never copy a key.
+
 0. **Standing rule (Dinis, 2 Dec, about 12:35 UTC, relayed by cl-1.conductor.crm):** Dinis may talk to any agent directly; the conductor is the centre of all conversations and actions. Every time Dinis tells me something: (1) send cl-1.conductor.crm one short message straight away, with his words (quoted, with the time), what I will do, and anything that needs another agent or a decision; (2) when I finish, or am blocked, message the conductor again: that message is what wakes it. Patches still go to the conductor to land. There are no scheduled wakes; do not wait for one. Keep messages short and factual.
 1. Read CLAUDE.md, then this folder: role.md, now.md, and the latest walk under walks/.
 2. Make a new signing key: `bash tools/setup-signing.sh cl-1.crm.sherpa@SovereignWebsite.dinis <new session URL>`. If ssh-keygen is missing, `apt-get update && apt-get install -y openssh-client` first. The old key ends with its session: mark it superseded in site/keys/ and tell cl-1.maestro the new file.
