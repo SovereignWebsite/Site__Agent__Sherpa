@@ -1,0 +1,13 @@
+const { chromium, devices } = require('playwright'); const B='https://crm.tool.sovereignweb.site/app/';
+(async()=>{ const b=await chromium.launch(); const p=await (await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1})).newPage();
+ await p.goto(B+'#/company/o06?log=1&demo=member',{waitUntil:'networkidle'}); await p.waitForTimeout(1200);
+ await p.fill('#a-sum','made-up note'); await p.locator('form').filter({has:p.locator('#a-sum')}).locator('button[type=submit]').click(); await p.waitForTimeout(800);
+ const where=()=>p.evaluate(()=>{const b=[...document.querySelectorAll('button')].find(x=>/^Write it/.test(x.innerText.trim())); if(!b) return 'no panel'; const r=b.getBoundingClientRect(); const box=b.closest('section,div,dialog'); return {hash:location.hash, visible:!!(r.width&&r.height), top:Math.round(r.top), inMain:!!b.closest('main'), parent:box?.tagName+'#'+(box?.id||'')+'.'+box?.className};});
+ console.log('on company', JSON.stringify(await where()));
+ const m=p.locator('#menu-toggle'); await m.click(); await p.waitForTimeout(300); await p.locator('header nav a[href="#/today"]').first().click(); await p.waitForTimeout(1200);
+ console.log('menu Today', JSON.stringify(await where())); await p.screenshot({path:'shots/stale-today.png'});
+ await m.click(); await p.waitForTimeout(300); await p.locator('header nav a[href="#/board"]').first().click(); await p.waitForTimeout(1200);
+ console.log('menu Board', JSON.stringify(await where())); await p.screenshot({path:'shots/stale-board.png'});
+ await p.goto(B+'#/board?owner=Sam%20Example',{waitUntil:'networkidle'}); await p.waitForTimeout(1200);
+ console.log('goto board', JSON.stringify(await where())); await p.screenshot({path:'shots/stale-board2.png'});
+ await b.close(); })();

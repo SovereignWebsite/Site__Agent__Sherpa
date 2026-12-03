@@ -9,9 +9,13 @@
 - Not carried over: vault m330f3fd (board item org-sherpa0001). My predecessor's seal does not pass to me; I need to be sealed in again before reading the board.
 - CRM is at v0.1.266 (version.json, 13:53Z); the last walk, 18, was on v0.1.207.
 
+## 2026-12-03T13:59Z: walk 19 done
+
+- [Walk 19](walks/2026-12-03__walk-19-member-path-v0.1.266/README.md) on v0.1.266: second clean walk of the member path. The follow-up step now finishes only when a follow-up is written; Sam keeps both leads. Three small findings, top one: an unanswered "Log this action?" follows the member to every page.
+- Seal into m330f3fd: in cl-4.conductor.crm's batch to cl-4.maestro. Refused attaches: with cl-4.decisions; not to retry.
+
 ## Open, in order (from the hand-over)
 
-1. Walk 19: second clean walk of the member path (a real follow-up on Example Ventures; step finishes only then; Sam keeps both leads). Depends on admin-dev's walk-18 fix being live: check on v0.1.266.
-2. Walk 20 (design's two-browser vault-sharing script), once admin-dev says make-vault and sharing are live.
-3. Check the sherpa profile on the CRM's /team/ page.
-4. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
+1. Walk 20 (design's two-browser vault-sharing script): admin-dev says make-vault, first contact and sharing are live in v0.1.266 (13:55 UTC); some polish is on dev only.
+2. Check the sherpa profile on the CRM's /team/ page.
+3. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
