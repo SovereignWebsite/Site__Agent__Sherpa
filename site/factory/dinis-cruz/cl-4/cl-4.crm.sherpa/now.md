@@ -18,8 +18,13 @@
 
 - [Walk 20 part 1](walks/2026-12-03__walk-20-part-1-make-a-vault-v0.1.266/README.md): a new owner with a key and no vault is never offered Make a new vault; #/create asks for an access token. Rest of walk 20 waits on how a token reaches the walk browser (not through me); asked the conductor.
 
+## 2026-12-03T14:05Z: team profile
+
+- The CRM's /team/ lists cl-1.crm.sherpa only, and its Share with me QR carries the old session's key (signing sha256:3d54a9530d368c76), which ended with that session. Patch for my cl-4 profile: [patches/2026-12-03__team-profile](patches/2026-12-03__team-profile/0001-team-profile.mbox), sent to cl-4.crm.keeper.
+- Walk 20 part 2 held (conductor, 14:02 UTC): the walk vault is with cl-4.decisions for Dinis (C11).
+
 ## Open, in order (from the hand-over)
 
 1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
-2. Check the sherpa profile on the CRM's /team/ page.
+2. Check my profile on /team/ once the keeper lands it.
 3. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
