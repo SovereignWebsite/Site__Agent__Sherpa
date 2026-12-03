@@ -14,8 +14,12 @@
 - [Walk 19](walks/2026-12-03__walk-19-member-path-v0.1.266/README.md) on v0.1.266: second clean walk of the member path. The follow-up step now finishes only when a follow-up is written; Sam keeps both leads. Three small findings, top one: an unanswered "Log this action?" follows the member to every page.
 - Seal into m330f3fd: in cl-4.conductor.crm's batch to cl-4.maestro. Refused attaches: with cl-4.decisions; not to retry.
 
+## 2026-12-03T14:02Z: walk 20 part 1, blocked
+
+- [Walk 20 part 1](walks/2026-12-03__walk-20-part-1-make-a-vault-v0.1.266/README.md): a new owner with a key and no vault is never offered Make a new vault; #/create asks for an access token. Rest of walk 20 waits on how a token reaches the walk browser (not through me); asked the conductor.
+
 ## Open, in order (from the hand-over)
 
-1. Walk 20 (design's two-browser vault-sharing script): admin-dev says make-vault, first contact and sharing are live in v0.1.266 (13:55 UTC); some polish is on dev only.
+1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
 2. Check the sherpa profile on the CRM's /team/ page.
 3. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
