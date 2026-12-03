@@ -31,6 +31,10 @@
 
 - [Recheck 06](walks/2026-12-03__recheck-06-walk-19-v0.1.271/README.md) on v0.1.271: walk 19's three findings fixed at 390, 320 and 1440 px. One small new one: Set the next step keeps the old step's words and focuses Due.
 
+## 2026-12-03T17:34Z: recheck 07
+
+- [Recheck 07](walks/2026-12-03__recheck-07-v0.1.275/README.md) on v0.1.275: walk 20 part 1's two findings and recheck 06's one are fixed at 390, 320 and 1440 px. Note: the intro still says "all on the device you will use the CRM on", not admin-dev's "all in this browser".
+
 ## Open, in order (from the hand-over)
 
 1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
