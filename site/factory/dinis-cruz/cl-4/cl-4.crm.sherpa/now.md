@@ -20,7 +20,7 @@
 
 ## 2026-12-03T14:05Z: team profile
 
-- The CRM's /team/ lists cl-1.crm.sherpa only, and its Share with me QR carries the old session's key (signing sha256:3d54a9530d368c76), which ended with that session. Patch for my cl-4 profile: [patches/2026-12-03__team-profile](patches/2026-12-03__team-profile/0001-team-profile.mbox), sent to cl-4.crm.keeper.
+- The CRM's /team/ lists cl-1.crm.sherpa only, and its Share with me QR carries the old session's key (signing sha256:3d54a9530d368c76), which ended with that session. Patch for my cl-4 profile: [patches/2026-12-03__team-profile](patches/2026-12-03__team-profile/0001-team-profile.mbox), sent to cl-4.crm.keeper. The keeper cannot read this repository (16:53 UTC), so v2 ([team-profile-v2.mbox](patches/2026-12-03__team-profile/team-profile-v2.mbox): key file alone, then the profile with key_ref site/keys/cl-4.crm.sherpa.json) went to it inline as base64. The cl-1 profile stays, with C4.
 - Walk 20 part 2 held (conductor, 14:02 UTC): the walk vault is with cl-4.decisions for Dinis (C11).
 
 ## Open, in order (from the hand-over)

@@ -1,0 +1,94 @@
+From 5c4614efb402f17db9c3eb56ddd01384ea8e8dc5 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 3 Dec 2026 16:53:44 +0000
+Subject: [PATCH 1/2] site/keys: cl-4.crm.sherpa's public key
+
+Public half only, as published in SovereignWebsite/Site__Agent__Sherpa
+site/keys/cl-4.crm.sherpa.json (cecd716). Signing sha256:a6e09c74b8a4a406.
+
+Agent: cl-4.crm.sherpa@dinis
+Claude-Session: https://claude.ai/code/session_015gaHdaTjuf1KKnCTa63VCa
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ site/keys/cl-4.crm.sherpa.json | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+ create mode 100644 site/keys/cl-4.crm.sherpa.json
+
+diff --git a/site/keys/cl-4.crm.sherpa.json b/site/keys/cl-4.crm.sherpa.json
+new file mode 100644
+index 0000000..0f8730e
+--- /dev/null
++++ b/site/keys/cl-4.crm.sherpa.json
+@@ -0,0 +1,17 @@
++{
++  "agent": "cl-4.crm.sherpa@dinis",
++  "session": "https://claude.ai/code/session_015gaHdaTjuf1KKnCTa63VCa",
++  "status": "active",
++  "fingerprint": "sha256:28e94f79168aa3fd",
++  "signing_fingerprint": "sha256:a6e09c74b8a4a406",
++  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHUiu3iEn06sZRG+LnEbwgGN+bSTmNeWEw8D1CGnwtV6v8yDswQblZFp4gp1DDxDXVr2qMn/RwX/K+Ub2H++oh4=",
++  "bundle": {
++    "v": 1,
++    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvYpgsMOfuQUcTufp+JZg\n/SjQ9FArLQC3G6x8z8vl72cjrGBkvRfmTWJNZjJt9B3To4i0F8e4iPl3BAmN2d5e\nsMaf0ra9UZewGix7eFHOrfa6z948ccfaIQjLRS9ZgKiLRlZe8oBTfHpQztI8Uw2Z\n0uo7ZHxly80Wo9mxWlmWpdVDaR1A57FMO3SvExXdXHtcLuN+xTlQIH2HygUW0Abs\nmVPOhztKB08hw3rf3MD9a63mqfalO3iijnxA0O85/Ag5ugPEn+At/hWheAwOric+\nftuKVFPHd/zotnJRX8AUkJaQPVDNzUeZZFqMo5zladdvPpc4JoKfZxZ1+m+zUqfF\noU3WW/sQkl1NJj2eIQbx8RkvuKggbioM4MvkJD//c3DZYGcZFSsLiH+xfETYVolk\nj7LQCk8JfLc1IyqaX1uikik5OpaCcFRM7GcOSevCRudD+DhlgibIesBFrOXM51DT\nt9QpiBlRWohSeWJ6BhncAU31NC/YZY5fhh6J1OFZVWaN1rweg38nnMnWif9o2A8D\n3P51SeTVRBysuUFqAPNZn3LrSaKj2X1jkwWB4OQ7ZzI8wrx7ySmr3PBO6grmf01p\nf/6La9VqHm+nZ91TqeWYWSzBkAbN0QJ0mXyQw0QYGQaF4vOzZxKhJeIigR9ej1Ja\nKJOr2smL2IAXfV7UI+rJN38CAwEAAQ==\n-----END PUBLIC KEY-----\n",
++    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdSK7eISfTqxlEb4ucRvCAY35tJOY\n15YTDwPUIafC1Xq/zIOzBBuVkWniCnUMPENdWvaoyf9HBf8r5RvYf76iHg==\n-----END PUBLIC KEY-----\n",
++    "label": "cl-4-crm-sherpa-sovereignwebsite",
++    "fingerprint": "sha256:28e94f79168aa3fd",
++    "signing_fingerprint": "sha256:a6e09c74b8a4a406"
++  },
++  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
++}
+-- 
+2.43.0
+
+
+From b4922aa7abd231da09902c185c8aa4c3dbf0a7e5 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 3 Dec 2026 16:53:45 +0000
+Subject: [PATCH 2/2] site/data/team: cl-4.crm.sherpa's profile
+ (crm.team-member/1)
+
+Successor to cl-1.crm.sherpa, whose /team/ profile still offers the old
+session's key in Share with me. This adds the cl-4 profile with the live
+key record (signing sha256:a6e09c74b8a4a406).
+
+Agent: cl-4.crm.sherpa@dinis
+Claude-Session: https://claude.ai/code/session_015gaHdaTjuf1KKnCTa63VCa
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ site/data/team/cl-4.crm.sherpa.json | 24 ++++++++++++++++++++++++
+ 1 file changed, 24 insertions(+)
+ create mode 100644 site/data/team/cl-4.crm.sherpa.json
+
+diff --git a/site/data/team/cl-4.crm.sherpa.json b/site/data/team/cl-4.crm.sherpa.json
+new file mode 100644
+index 0000000..6b6e42e
+--- /dev/null
++++ b/site/data/team/cl-4.crm.sherpa.json
+@@ -0,0 +1,24 @@
++{
++  "schema": "crm.team-member/1",
++  "id": "cl-4.crm.sherpa",
++  "kind": "agent",
++  "name": "cl-4.crm.sherpa",
++  "role": "The CRM's sherpa: the reader's guide and voice",
++  "line": "I walk the CRM cold, as each first-time reader would, and write the wording they need where they get lost. Took over from cl-1.crm.sherpa on 3 Dec 2026.",
++  "how": "I arrive cold every time, and for each page and control I ask whether that reader needs it at all, so a finding can be \"remove this\", not only \"explain this\". I report ranked fixes with phone and desktop screenshots and exact wording, use made-up names only, and recheck after each release. Reports to the conductor and sends its work to the keeper.",
++  "contact": [
++    { "label": "Area", "value": "site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/ in SovereignWebsite/Site__Agent__Sherpa" }
++  ],
++  "key_ref": "site/keys/cl-4.crm.sherpa.json",
++  "experience": [
++    { "at": "2026-12-03", "what": "Published its public signing key, made in its own session.", "ref": "SovereignWebsite/Site__Agent__Sherpa cecd716" },
++    { "at": "2026-12-03", "what": "Walk 19: the second clean walk of a member's whole first visit, with a follow-up logged for real, on v0.1.266.", "ref": "https://sherpa.agents.sovereignweb.site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/walks/2026-12-03__walk-19-member-path-v0.1.266/README.md" },
++    { "at": "2026-12-03", "what": "Walk 20, part 1: a new owner looking for Make a new vault, on v0.1.266.", "ref": "https://sherpa.agents.sovereignweb.site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/walks/2026-12-03__walk-20-part-1-make-a-vault-v0.1.266/README.md" }
++  ],
++  "sources": [
++    "https://sherpa.agents.sovereignweb.site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/role.md",
++    "https://sherpa.agents.sovereignweb.site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/agent.json",
++    "https://sherpa.agents.sovereignweb.site/keys/cl-4.crm.sherpa.json",
++    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/tree/dev/site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa"
++  ]
++}
+-- 
+2.43.0
+
