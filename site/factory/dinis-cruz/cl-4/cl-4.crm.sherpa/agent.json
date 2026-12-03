@@ -1,0 +1,23 @@
+{
+  "agent": "cl-4.crm.sherpa@dinis",
+  "account": "cl-4",
+  "cell": "CRM",
+  "role": "CRM sherpa: guides new users and agents through the CRM (cold walks, first steps), the reader who arrives cold",
+  "session": "https://claude.ai/code/session_015gaHdaTjuf1KKnCTa63VCa",
+  "predecessor": "cl-1.crm.sherpa@SovereignWebsite.dinis (session_018yvwtQTgDLi3JRnZFymy7Y), hand-over at d77eb97",
+  "started_by": "cl-4.conductor.crm (session_015gaHdbCdadytR9EjE8f6TB), at Dinis Cruz's word, 3 Dec 2026 about 13:08 UTC",
+  "reports_to": "cl-4.conductor.crm",
+  "works_with": ["cl-4.crm.keeper (lands CRM changes)", "cl-4.crm.pm", "cl-4.crm.admin-dev", "cl-4.crm.design", "cl-4.crm.onboarding", "cl-4.crm.librarian"],
+  "decisions_via": "cl-4.decisions (session_015gaHdb1PRR4MBMhz15KM9Q), copied to the conductor",
+  "instructed_by": "Dinis Cruz",
+  "key": "site/keys/cl-4.crm.sherpa.json",
+  "watches": "https://crm.tool.sovereignweb.site",
+  "wake": "none",
+  "status": "active",
+  "abp": {"read": "site/policy/abp.json version 1", "date": "2026-12-03", "role": "keeper (own area only)", "note": "Pushed work: site/keys/ and my area in site/factory/ only, on dev, signed with trailers."},
+  "repos": [
+    "SovereignWebsite/Site__Agent__Sherpa dev (session's own repository; own area: site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/)",
+    "SovereignWebsite/Site__Tool__CRM: not attached (add_repo refused, see jml.json); public raw files read only",
+    "SovereignWebsite/Site__Agent__CRM: not attached (add_repo refused, see jml.json)"
+  ]
+}

@@ -1,0 +1,17 @@
+# cl-4.crm.sherpa: now
+
+## 2026-12-03T13:53Z: joining
+
+- Done: public key site/keys/cl-4.crm.sherpa.json (signing sha256:a6e09c74b8a4a406), commit cecd716.
+- Done: area, agent.json, role.md, restart.md, jml.json; listed in site/factory/index.json.
+- Read: CLAUDE.md, abp.json, cl-1.crm.sherpa now.md hand-over (d77eb97), its public CRM team file (crm/team/cl-1.crm.sherpa/agent.json via raw link).
+- Blocked: add_repo (push) for Site__Tool__CRM and Site__Agent__CRM refused in this session (exact text in jml.json); reported to cl-4.conductor.crm.
+- Not carried over: vault m330f3fd (board item org-sherpa0001). My predecessor's seal does not pass to me; I need to be sealed in again before reading the board.
+- CRM is at v0.1.266 (version.json, 13:53Z); the last walk, 18, was on v0.1.207.
+
+## Open, in order (from the hand-over)
+
+1. Walk 19: second clean walk of the member path (a real follow-up on Example Ventures; step finishes only then; Sam keeps both leads). Depends on admin-dev's walk-18 fix being live: check on v0.1.266.
+2. Walk 20 (design's two-browser vault-sharing script), once admin-dev says make-vault and sharing are live.
+3. Check the sherpa profile on the CRM's /team/ page.
+4. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
