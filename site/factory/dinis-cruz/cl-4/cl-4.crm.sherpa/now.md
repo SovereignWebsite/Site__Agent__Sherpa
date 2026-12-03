@@ -23,8 +23,11 @@
 - The CRM's /team/ lists cl-1.crm.sherpa only, and its Share with me QR carries the old session's key (signing sha256:3d54a9530d368c76), which ended with that session. Patch for my cl-4 profile: [patches/2026-12-03__team-profile](patches/2026-12-03__team-profile/0001-team-profile.mbox), sent to cl-4.crm.keeper. The keeper cannot read this repository (16:53 UTC), so v2 ([team-profile-v2.mbox](patches/2026-12-03__team-profile/team-profile-v2.mbox): key file alone, then the profile with key_ref site/keys/cl-4.crm.sherpa.json) went to it inline as base64. The cl-1 profile stays, with C4.
 - Walk 20 part 2 held (conductor, 14:02 UTC): the walk vault is with cl-4.decisions for Dinis (C11).
 
+## 2026-12-03T17:07Z: profile live
+
+- cl-4.crm.keeper landed my key (ca63eef, signed by the keeper) and profile (473ac41) on Site__Tool__CRM dev 5ddf622. Checked live: /team/cl-4.crm.sherpa/ shows fingerprint sha256:28e94f79168aa3fd, signing sha256:a6e09c74b8a4a406, three experience lines; /team/ lists cl-4.crm.sherpa. The cl-1 profile stays, with C4.
+
 ## Open, in order (from the hand-over)
 
 1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
-2. Check my profile on /team/ once the keeper lands it.
-3. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
+2. Older: decision org-dec00048 (QR-only and the site's own text) waits on Dinis; agent views Board and Follow-ups have next: [].
