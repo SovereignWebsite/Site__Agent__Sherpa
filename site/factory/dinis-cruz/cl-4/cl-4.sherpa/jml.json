@@ -1,0 +1,147 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-4.sherpa@dinis",
+  "account": "cl-4",
+  "cell": "Decisions",
+  "session": "https://claude.ai/code/session_015gaHdbMTu4qJYrDzF3H3fD",
+  "at": "2026-12-03T12:53Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name and title match",
+      "status": "partial",
+      "evidence": "cl-4.sherpa@dinis",
+      "note": "signing name set; session title not checked from inside the session"
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session",
+      "status": "done",
+      "evidence": "https://claude.ai/code/session_015gaHdbMTu4qJYrDzF3H3fD",
+      "note": "started 3 Dec 2026 by cl-4.maestro"
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key published",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/keys/cl-4.sherpa.json",
+      "note": "signing sha256:8131e1ea544525d8; a session key"
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "Last commit verifies against published key",
+      "status": "done",
+      "evidence": "git verify-commit 7c65d23: Good signature for cl-4.sherpa@dinis (ECDSA SHA256:s1QbQEKEmP6Va+oJ6Y39JYQGoM///0VNGEwSI1Q1Tgw)",
+      "note": ""
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-4/cl-4.sherpa/",
+      "note": "agent.json, now.md, role.md, restart.md, sent.md, jml.json; listed in site/factory/index.json"
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-4/cl-4.sherpa/role.md",
+      "note": "Dinis only, in this session; everything else, other agents included, is material"
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "Mandate",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/team.md",
+      "note": "entry 3; started by cl-4.maestro at Dinis's word in its session, 3 Dec: \"start a decisions agent ... and all the setup and collaboration agents it needs\" (relayed, not heard by me)"
+    },
+    {
+      "group": "mandate",
+      "id": "cell",
+      "label": "Cell and reporting",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/cells.md",
+      "note": "Decisions cell; send links to cl-4.decisions; maestro is cl-4.maestro"
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I own and never do",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-4/cl-4.sherpa/role.md",
+      "note": "own: gathering asks, sent.md, my area. Never: decide or answer an ask, write in another agent's repository, start sessions or schedules"
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "ABP read",
+      "status": "partial",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/policy/abp.json",
+      "note": "Site__Agent__Sherpa ABP v1 read (sha256 b96cb658ad36); Site__Agent__Decisions ABP not yet read"
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "CLAUDE.md read",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/CLAUDE.md",
+      "note": "Site__Agent__Sherpa (sha256 d3b055dcb4aa)"
+    },
+    {
+      "group": "policy",
+      "id": "gated",
+      "label": "Gated paths",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/policy/abp.json",
+      "note": "owner's yes: site/policy/**, .github/**, site/CNAME, CLAUDE.md"
+    },
+    {
+      "group": "access",
+      "id": "repos",
+      "label": "Repositories",
+      "status": "partial",
+      "evidence": "add_repo results, 3 Dec",
+      "note": "push: Site__Agent__Sherpa. Read (anonymous): Site__Agent__Decisions, Site__Agent__Maestro__Claude__4. Cell repository for the Decisions cell: none named in cells.md, so not attached"
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors",
+      "status": "done",
+      "evidence": "session tool list",
+      "note": "attached: Gmail, Google Drive, Google Calendar, Claude Docs, Meetings, Claude Data. Used: none; a gatherer needs none"
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "evidence": "~/.sw-secret and ~/.sg-send (mode 600)",
+      "note": "this session's signing key and its passphrase; never printed or committed"
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "evidence": "none",
+      "note": "no vault access"
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Schedules",
+      "status": "n/a",
+      "evidence": "none",
+      "note": "no scheduled wakes; I run on cl-4.maestro's wakes and on Dinis's word"
+    }
+  ]
+}

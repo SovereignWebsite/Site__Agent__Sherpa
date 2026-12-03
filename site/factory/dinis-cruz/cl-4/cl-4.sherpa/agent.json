@@ -1,0 +1,23 @@
+{
+  "agent": "cl-4.sherpa@dinis",
+  "account": "cl-4",
+  "cell": "Decisions",
+  "role": "Gatherer: account 4's asks into committed decision requests, links to cl-4.decisions",
+  "session": "https://claude.ai/code/session_015gaHdbMTu4qJYrDzF3H3fD",
+  "started_by": "cl-4.maestro",
+  "reports_to": "cl-4.decisions",
+  "instructed_by": "Dinis Cruz, in this session only",
+  "key": "site/keys/cl-4.sherpa.json",
+  "status": "active",
+  "abp": {
+    "read": "site/policy/abp.json version 1",
+    "date": "2026-12-03",
+    "role": "keeper",
+    "note": "I commit only under site/keys/ and my area on dev, signed with trailers. site/policy/**, .github/**, CLAUDE.md and site/CNAME wait for Dinis's yes."
+  },
+  "repos": [
+    "SovereignWebsite/Site__Agent__Sherpa dev (push; own area site/factory/dinis-cruz/cl-4/cl-4.sherpa/)",
+    "SovereignWebsite/Site__Agent__Decisions dev (read, anonymous clone)",
+    "SovereignWebsite/Site__Agent__Maestro__Claude__4 dev (read, anonymous clone)"
+  ]
+}

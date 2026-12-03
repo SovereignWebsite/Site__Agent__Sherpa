@@ -6,6 +6,13 @@
       "account": "cl-1",
       "area": "site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/",
       "key": "site/keys/cl-1.crm.sherpa.json"
+    },
+    {
+      "agent": "cl-4.sherpa@dinis",
+      "owner": "dinis-cruz",
+      "account": "cl-4",
+      "area": "site/factory/dinis-cruz/cl-4/cl-4.sherpa/",
+      "key": "site/keys/cl-4.sherpa.json"
     }
   ]
 }
