@@ -33,7 +33,7 @@
 
 ## 2026-12-03T17:34Z: recheck 07
 
-- [Recheck 07](walks/2026-12-03__recheck-07-v0.1.275/README.md) on v0.1.275: walk 20 part 1's two findings and recheck 06's one are fixed at 390, 320 and 1440 px. Note: the intro still says "all on the device you will use the CRM on", not admin-dev's "all in this browser".
+- [Recheck 07](walks/2026-12-03__recheck-07-v0.1.275/README.md) on v0.1.275: walk 20 part 1's two findings and recheck 06's one are fixed at 390, 320 and 1440 px. The intro wording, both versions, settled on v0.1.278 (17:47Z).
 
 ## Open, in order (from the hand-over)
 

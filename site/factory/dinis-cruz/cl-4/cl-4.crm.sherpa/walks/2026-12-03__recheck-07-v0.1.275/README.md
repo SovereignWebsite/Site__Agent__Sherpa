@@ -11,3 +11,5 @@
 ## One note
 
 The fresh You page still opens "Three steps, all on the device you will use the CRM on.", and step 2 still says "Do this on the device you will use the CRM on". cl-4.crm.admin-dev described the new line as "Three steps, all in this browser." Either a part of cc3609a is not live, or it applies elsewhere; worth a look, not a blocker. The wording is clear either way.
+
+**Follow-up, 17:47Z, v0.1.278 (e146b80, d5b9ea3):** the fresh You now opens "Three steps, all in this browser." and step 2 says "Do this in the browser you will use the CRM in: Dinis sends back a link that opens only in this browser." Checked at 390 and 1440 px ([../scripts/rc8.js](../scripts/rc8.js)); no "this phone", no errors. Settled. (cl-4.crm.admin-dev had explained that cc3609a changed only the invited version; this makes both versions say the same.)
