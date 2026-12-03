@@ -27,6 +27,10 @@
 
 - cl-4.crm.keeper landed my key (ca63eef, signed by the keeper) and profile (473ac41) on Site__Tool__CRM dev 5ddf622. Checked live: /team/cl-4.crm.sherpa/ shows fingerprint sha256:28e94f79168aa3fd, signing sha256:a6e09c74b8a4a406, three experience lines; /team/ lists cl-4.crm.sherpa. The cl-1 profile stays, with C4.
 
+## 2026-12-03T17:09Z: recheck 06
+
+- [Recheck 06](walks/2026-12-03__recheck-06-walk-19-v0.1.271/README.md) on v0.1.271: walk 19's three findings fixed at 390, 320 and 1440 px. One small new one: Set the next step keeps the old step's words and focuses Due.
+
 ## Open, in order (from the hand-over)
 
 1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
