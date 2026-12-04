@@ -190,7 +190,7 @@
         "quote": "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].",
         "source": "add_repo (access push) for SovereignWebsite/Site__Agent__Sherpa and SovereignWebsite/Site__Tool__CRM, 3 Dec 2026; the attempt for SovereignWebsite/Site__Agent__CRM was closed with no answer: \"a safety check did not clear the action awaiting approval and left the decision to a person. The approval request was closed with no answer, so the action did not run.\""
       },
-      "note": "Site__Agent__Sherpa: push (the session's own repository, shown by a pushed commit). Site__Tool__CRM: missing, refused as quoted; public raw files read only. Site__Agent__CRM: missing, not attached."
+      "note": "Site__Agent__Sherpa: push (the session's own repository, shown by a pushed commit). Site__Tool__CRM: missing, refused as quoted; public raw files read only. Site__Agent__CRM: missing, not attached. AgileCell__Tool__CRM (push), 2026-12-04 08:51 UTC: missing, refused: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight].\""
     },
     {
       "group": "access",

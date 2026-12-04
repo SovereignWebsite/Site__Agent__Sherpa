@@ -35,6 +35,10 @@
 
 - [Recheck 07](walks/2026-12-03__recheck-07-v0.1.275/README.md) on v0.1.275: walk 20 part 1's two findings and recheck 06's one are fixed at 390, 320 and 1440 px. The intro wording, both versions, settled on v0.1.278 (17:47Z).
 
+## 2026-12-04T08:51Z: cell repository
+
+- add_repo SovereignWebsite/AgileCell__Tool__CRM (push) refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Sent word for word to cl-4.maestro and cl-4.conductor.crm; not retrying. Offered the keeper route for my key, as for Site__Tool__CRM.
+
 ## Open, in order (from the hand-over)
 
 1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
