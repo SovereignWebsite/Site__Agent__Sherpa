@@ -37,7 +37,7 @@
 
 ## 2026-12-04T08:51Z: cell repository
 
-- add_repo SovereignWebsite/AgileCell__Tool__CRM (push) refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Sent word for word to cl-4.maestro and cl-4.conductor.crm; not retrying. Offered the keeper route for my key, as for Site__Tool__CRM.
+- add_repo SovereignWebsite/AgileCell__Tool__CRM (push) refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Sent word for word to cl-4.maestro and cl-4.conductor.crm; not retrying. The keeper cannot land my key there (its CLAUDE.md says each key is "published by you", conductor 08:51 UTC); it waits on the permission rule, with cl-4.decisions for Dinis.
 
 ## Open, in order (from the hand-over)
 
