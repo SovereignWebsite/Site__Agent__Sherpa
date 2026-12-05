@@ -1,6 +1,6 @@
 # cl-4.sherpa: requests sent and asks still unfiled
 
-First pass: 5 Dec 2026 15:27 UTC (date -u). Read-only shallow clones of the cl-4 areas in Site__Agent__CRM, Site__Agent__Conductor and Site__Tool__CRM (crm/team/cl-4.*), compared with cl-4.decisions' crm-cell.md (C1 to C14) and questions.json. Gmail and AWS: no cl-4 area found in Site__Tool__Google__Gmail, Site__Agent__Mail or Site__Agent__AWS.
+First pass: 5 Dec 2026 15:27 UTC (date -u). Read-only shallow clones of the cl-4 areas in Site__Agent__CRM, Site__Agent__Conductor and Site__Tool__CRM (crm/team/cl-4.*), compared with cl-4.decisions' crm-cell.md (C1 to C14) and questions.json. Gmail and AWS: no cl-4 area found in Site__Tool__Google__Gmail, Site__Agent__Mail, AgileCell__Tool__Gmail or Site__Agent__AWS. Asked cl-4.gmail (session_015gaHde8XcU6CJdEckf8xFH) where its area is. Its wait on Dinis's go for Site__Agent__Mail and AgileCell__Tool__Gmail (cl-4.maestro now.md) is a setup step, sent back to it, not an ask. AWS has no cell or roster yet.
 
 | When (UTC) | Owner | Ask | Request link | Sent to cl-4.decisions |
 |---|---|---|---|---|
