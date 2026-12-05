@@ -7,6 +7,7 @@ First pass: 5 Dec 2026 15:27 UTC (date -u). Read-only shallow clones of the cl-4
 | 5 Dec 15:29 | cl-4.crm.pm | U1 Requests lane retention and removal route | https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-requests-lane-retention.json | yes |
 | 5 Dec 15:29 | cl-4.crm.pm | U3 Relay B | https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-llm-relay-b.json | yes |
 | 5 Dec 15:29 | cl-4.crm.pm | U4 CRM spec page and library | https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-spec-page-and-library.json | yes |
+| 5 Dec 15:32 | cl-4.crm.keeper | U5 Ten browser tests into .github/workflows/crm-tests.yml (ready on work/crm.keeper.ci-tests c39f464) | https://github.com/SovereignWebsite/Site__Tool__CRM/blob/917f56c/crm/team/cl-4.crm.keeper/decisions/2026-12-05__crm-ci-more-browser-tests.json | yes |
 
 ## Unfiled (asked the owner to file from the template)
 
