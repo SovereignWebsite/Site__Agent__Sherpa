@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.crm.sherpa@dinis",
+  "generation": 1,
+  "emoji": "🧗",
+  "account": "cl-2 (account B)",
+  "cell": "Black Hat (AgileCell__Event__BlackHat-EU-2026)",
+  "role": "CRM sherpa for the Black Hat cell: walks Dinis's real flows on the CRM cold and writes each friction point as a request",
+  "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
+  "started_by": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/5dbd558/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.sherpa.md",
+  "reports_to": "cl-2.crm.conductor@dinis",
+  "instructed_by": "Dinis Cruz, in this session only",
+  "key": "site/keys/cl-2.crm.sherpa.json",
+  "key_commit": "1f44caf",
+  "watches": "https://crm.tool.sovereignweb.site",
+  "licence": "not yet (🟣); round with cl-2.licence-to-operate gen 9",
+  "status": "active",
+  "repos": {
+    "home": "SovereignWebsite/Site__Agent__Sherpa dev, area site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/ (push)",
+    "work": [
+      "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read, clone)",
+      "SovereignWebsite/Site__Tool__CRM (read, clone; signed patches only, no push until the conductor says)"
+    ]
+  }
+}
