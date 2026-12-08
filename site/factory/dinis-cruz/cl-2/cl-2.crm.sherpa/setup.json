@@ -4,7 +4,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
   "generation": 1,
   "account": "cl-2 (account B)",
-  "parent": {"agent": "cl-2.crm.conductor@dinis gen 5", "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN"},
+  "parent": {
+    "agent": "cl-2.crm.conductor@dinis gen 5",
+    "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN"
+  },
   "started_at": "2026-12-08T21:17:08Z",
   "basis": {
     "words": "agents are started by the cell's conductor, on the same agent repository",
@@ -13,12 +16,38 @@
   },
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/5dbd558/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.sherpa.md",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Sherpa", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/", "access": "push"},
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Sherpa",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/",
+    "access": "push"
+  },
   "working_repositories": [
-    {"repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026", "access": "read (clone)"},
-    {"repo": "SovereignWebsite/Site__Tool__CRM", "access": "read (clone); signed patches sent to the conductor, no push until told"}
+    {
+      "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+      "access": "read (clone)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "access": "read (clone); signed patches sent to the conductor, no push until told"
+    }
   ],
-  "key": {"file": "site/keys/cl-2.crm.sherpa.json", "commit": "1f44caf", "fingerprint": "sha256:3be5ea010b6eed67", "signing_fingerprint": "sha256:922a85f1d15fcaee"},
+  "key": {
+    "file": "site/keys/cl-2.crm.sherpa.json",
+    "commit": "1f44caf",
+    "fingerprint": "sha256:3be5ea010b6eed67",
+    "signing_fingerprint": "sha256:922a85f1d15fcaee"
+  },
   "recycle": "380k on my own; not while Dinis works with me",
-  "written_at": "2026-12-08T21:18:19Z"
+  "credentials_used": "none",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session, not named here",
+    "wake": "on demand (messages only; no scheduled wakes)",
+    "paid_tools": "none",
+    "quote": "5 to 20 USD per working session (cl-2.crm.conductor gen 5's quote, 21:16 UTC 8 Dec)",
+    "quote_rule": "quote before any paid run or new session; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "updated_at": "2026-12-08T21:24Z"
 }

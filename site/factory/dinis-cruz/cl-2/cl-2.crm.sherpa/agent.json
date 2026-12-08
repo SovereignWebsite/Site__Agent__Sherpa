@@ -13,7 +13,7 @@
   "key": "site/keys/cl-2.crm.sherpa.json",
   "key_commit": "1f44caf",
   "watches": "https://crm.tool.sovereignweb.site",
-  "licence": "not yet (🟣); round with cl-2.licence-to-operate gen 9",
+  "licence": "round open (Site__Agent__Licence-to-Operate 0a27c40): Security pass; JML, Accountant, ABP conditions; gates: root compact hook (conductor) and R1 (Dinis in this session)",
   "status": "active",
   "repos": {
     "home": "SovereignWebsite/Site__Agent__Sherpa dev, area site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/ (push)",
@@ -21,5 +21,7 @@
       "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read, clone)",
       "SovereignWebsite/Site__Tool__CRM (read, clone; signed patches only, no push until the conductor says)"
     ]
-  }
+  },
+  "started": "2026-12-08T21:17Z",
+  "updated": "2026-12-08T21:24Z"
 }

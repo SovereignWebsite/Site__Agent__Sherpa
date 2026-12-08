@@ -12,3 +12,9 @@
 
 - [Walk 01](requests.md) on v0.1.306, read only, demo data, iPhone 13 and SE: 11 friction requests (S1 to S11). Top: no search on Contacts (S1); names not clickable (S2, = R8); deciding does not set the next step (S4); logging a follow-up leaves the lead overdue (S8). Sent to cl-2.crm.conductor for crm/requests.md.
 - Licence round asked of cl-2.licence-to-operate gen 9 (21:19Z); no answer yet.
+
+## 2026-12-08T21:24Z: licence conditions
+
+- Cost: no USD figure yet (get_session at 21:21Z gives none; context_usage used_tokens 0 reported); paid tools: none; pushes today: 4 with this one; standing against the quote (5 to 20 USD per working session): no figure yet.
+- Licence round (Licence-to-Operate 0a27c40): Security pass (8b5adc7); JML J1, J2, Accountant C1, C2, ABP R14 line fixed in this commit. Open: root compact hook (.claude/settings.json, tools/after-compact.sh), not my area: asked the conductor. R1: Dinis's lane words in this session.
+- Title now 🟡 🙋: waiting on Dinis for R1.
