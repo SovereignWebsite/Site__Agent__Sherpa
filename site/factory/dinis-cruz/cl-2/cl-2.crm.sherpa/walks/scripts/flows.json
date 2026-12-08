@@ -1,0 +1,8 @@
+[{"go":"/app/#/today","tag":"f0-today"},
+{"go":"/app/#/people","tag":"f1-people"},
+{"fill":["input[type=search], #main input >> nth=0","Kowalski"],"tag":"f2-search"},
+{"click":"#main a:has-text('Kowalski')","tag":"f3-person"},
+{"go":"/app/#/decisions","tag":"f4-decisions"},
+{"click":"#main button:has-text('Other'), #main label:has-text('Other')","tag":"f5-other"},
+{"go":"/app/#/company/o06?log=1","tag":"f6-log"},
+{"go":"/app/#/board?due=overdue","tag":"f7-overdue"}]

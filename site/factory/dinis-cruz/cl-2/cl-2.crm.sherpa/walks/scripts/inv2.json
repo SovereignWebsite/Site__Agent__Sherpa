@@ -1,0 +1,1 @@
+[{"go":"/app/#/me","tag":"inv1-me"},{"fill":["#main input >> nth=0","Alex Example"],"tag":"inv2-filled"},{"click":"button:has-text('Make my key')","tag":"inv3-made"}]

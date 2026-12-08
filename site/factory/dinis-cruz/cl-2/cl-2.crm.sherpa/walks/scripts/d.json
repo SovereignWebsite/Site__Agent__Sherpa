@@ -1,0 +1,1 @@
+[{"go":"/app/#/today","tag":"d0-today-se"},{"click":"text=Decide","tag":"d1-decide"},{"click":"#main button:has-text('Yes, offer the pilot')","tag":"d2-yes"}]

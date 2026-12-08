@@ -1,0 +1,1 @@
+[{"go":"/app/#/people","tag":"c0"},{"click":"text=Open Contacts","tag":"c1-contacts"},{"fill":["#main input >> nth=0","Kowalski"],"tag":"c2-search"},{"click":"#main a:has-text('Rui Kowalski')","tag":"c3-click"},{"go":"/app/#/company/o06?log=1","tag":"c4-log"}]
