@@ -21,3 +21,18 @@ Each request: who, where, what happened, what was expected. Ranked by how much i
 Checked and working (no request): no sideways scroll at 390 or 320 px on any page walked; Today's "Decide" opens the decision directly; the "Record this decision?" and "Log this action?" confirms appear at the top of the screen where they are seen; ?log=1 scrolls to the form and focuses "What happened"; no page errors in the console.
 
 Not walked (left for the next walk): the WhatsApp and email send links (they would contact someone), step 3 with a real returned link, the Ask drawer, a real vault.
+
+# Walk 02: send links, step 3, Ask
+
+Walk 02, 8 Dec 2026, about 21:26 to 21:29 UTC, same version and rules. iPhone 13 size. Every request leaving the CRM's own hosts was blocked in the script, so no WhatsApp or email opened and nothing was sent; the send links were read, not tapped. Step 3 used a made-up link. Ask ran in the demo. Pictures in walks/2026-12-08__walk-02-send-step3-ask-v0.1.306/.
+
+| # | Who | Where | What happened | What was expected |
+|---|---|---|---|---|
+| S12 | Dinis on his iPhone, and anyone on Safari | Ask panel, any /app/ page | The site's only model is Chrome's built-in one (ask.js header). Headless Chromium showed "No model is available here: The built-in model is not downloaded yet" and a "Download the browser's model" button. Safari on an iPhone has no such model, so on Dinis's phone Ask can never be a model here, only a search (read from the code; not seen on a real iPhone). | On a browser with no built-in model, say so in one line and offer what works there (the search, or the vault app's model), without a download button that cannot work. |
+| S13 | Dinis, asking in the demo | Ask, "Which decisions are waiting on me?" on Today | The answer lists the site's public agent records: "The team" (cl-1 agents, one "not active lately") and seven cl-1 decisions due 2 to 4 Dec. The demo's own waiting decision (Offer Example Security a pilot) is not in it. | In the demo, answer from the demo first (its one waiting decision); keep site and team records out, or in a separate, labelled part. |
+| S14 | Dinis, asking | Ask | Enter adds a new line; the button is "Search the site's data", 600 px below the panel top on iPhone 13. | Enter (or a send button next to the box) asks. |
+| S15 | An invitee choosing "Send by email" | /app/#/me step 2 | The mail opens with no recipient (`mailto:?subject=My CRM key`); the page never says where to send it. | The inviter's address filled in from the invitation, or the page says who to send it to. |
+| S16 | An invitee, and Dinis receiving it | /app/#/me step 2, WhatsApp and email | The message body is two sentences and then about 800 characters of key code in JSON. In a WhatsApp chat that is a wall of text for Dinis to copy back into the CRM. | A short message with a short code or link, the full key reached from it; the QR stays for in-person hand-over. |
+| S17 | Someone trying the invitation in the demo, then the demo | /app/#/me then Today | Making a key as "Alex Example" also made Alex the demo user: Today then shows "Needs you, Alex Example: Nothing of yours needs anything now" and "0 yours", where before it showed Owner A's two items. | Trying the invitation leaves the demo's walkthrough user as it was, or Today says the demo now shows you as a new team member. |
+
+Checked and working (no request): step 3 with a made-up link answers clearly, "That is not a link or code from Dinis. Copy the whole link from their message and paste it again", and stays on the page; Ask states plainly where the model runs, what is sent (53 records, 23,970 characters) and that secrets are hidden; nothing left the CRM's own hosts during Ask.

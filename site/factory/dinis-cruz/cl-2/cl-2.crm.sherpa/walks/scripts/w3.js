@@ -1,0 +1,12 @@
+const { chromium, devices } = require('playwright');
+const B='https://crm.tool.sovereignweb.site';
+(async()=>{ const b=await chromium.launch(); const c=await b.newContext({...devices['iPhone 13']}); const p=await c.newPage();
+ const ext=[]; await c.route(u=>!u.href.startsWith(B)&&!/sgraph|sovereignweb/.test(u.host), r=>{ext.push(r.request().url().slice(0,100)); r.abort();});
+ await p.goto(B+'/app/#/today',{waitUntil:'networkidle'}); await p.waitForTimeout(1200);
+ await p.getByRole('button',{name:'Ask'}).click(); await p.waitForTimeout(1000);
+ const ta=p.locator('textarea:visible').last(); await ta.fill('Which decisions are waiting on me?');
+ const vis=await p.evaluate(()=>[...document.querySelectorAll('button')].filter(b=>b.offsetParent).map(b=>{const r=b.getBoundingClientRect();return b.innerText.trim()+' y'+Math.round(r.top+scrollY)}));
+ console.log('buttons',vis);
+ await p.getByRole('button',{name:/^(Ask|Send|Search)/}).last().click(); await p.waitForTimeout(3500);
+ await p.screenshot({path:'s-w3-answer.png'});
+ const t=await p.evaluate(()=>document.body.innerText); const i=t.indexOf('Which decisions are waiting'); console.log(t.slice(i,i+1200)); console.log('ext',ext); await b.close(); })();

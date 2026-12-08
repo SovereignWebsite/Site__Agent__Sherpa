@@ -18,3 +18,8 @@
 - Cost: no USD figure yet (get_session at 21:21Z gives none; context_usage used_tokens 0 reported); paid tools: none; pushes today: 4 with this one; standing against the quote (5 to 20 USD per working session): no figure yet.
 - Licence round (Licence-to-Operate 0a27c40): Security pass (8b5adc7); JML J1, J2, Accountant C1, C2, ABP R14 line fixed in this commit. Open: root compact hook (.claude/settings.json, tools/after-compact.sh), not my area: asked the conductor. R1: Dinis's lane words in this session.
 - Title now 🟡 🙋: waiting on Dinis for R1.
+
+## 2026-12-08T21:25Z: walk 02 done
+
+- Walk 02 (requests.md, S12 to S17): send links read not tapped, step 3 with a made-up link, Ask in the demo. Top: Ask has no model on an iPhone (S12); in the demo Ask answers with the site's stale agent decisions, not the demo's (S13); the email invite has no recipient (S15). Sent to cl-2.crm.conductor.
+- Cost: no USD figure yet from get_session; paid tools none; pushes today 5 with this one.
