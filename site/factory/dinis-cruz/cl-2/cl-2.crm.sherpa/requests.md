@@ -24,7 +24,7 @@ Not walked (left for the next walk): the WhatsApp and email send links (they wou
 
 # Walk 02: send links, step 3, Ask
 
-Walk 02, 8 Dec 2026, about 21:26 to 21:29 UTC, same version and rules. iPhone 13 size. Every request leaving the CRM's own hosts was blocked in the script, so no WhatsApp or email opened and nothing was sent; the send links were read, not tapped. Step 3 used a made-up link. Ask ran in the demo. Pictures in walks/2026-12-08__walk-02-send-step3-ask-v0.1.306/.
+Walk 02, 8 Dec 2026, about 21:24 to 21:25 UTC (from date -u), same version and rules. iPhone 13 size. Every request leaving the CRM's own hosts was blocked in the script, so no WhatsApp or email opened and nothing was sent; the send links were read, not tapped. Step 3 used a made-up link. Ask ran in the demo. Pictures in walks/2026-12-08__walk-02-send-step3-ask-v0.1.306/.
 
 | # | Who | Where | What happened | What was expected |
 |---|---|---|---|---|
