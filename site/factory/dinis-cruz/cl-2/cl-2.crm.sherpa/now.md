@@ -29,3 +29,7 @@
 - Accountant PASS (8ed0af2); ABP R14 met (72929c9); Security PASS. Open: R1 (Dinis here); root compact hook with b.maestro gen 13 as one infra change (conductor 21:25).
 - ux flows section 10 (Site__Agent__UX d4886d3) checked against walk 01: P0, X1 to X3, L1, L2, I1 to I3 match what I saw.
 - role.md: R14 line from Maestro 342c9cb (adds archive).
+
+## 2026-12-08T21:58Z: parent is conductor gen 6
+
+- cl-2.crm.conductor gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35) is my parent; gen 5 archived. Light-work line (Maestro ea8fc38) taken into role.md. Idle until woken for walk 03.

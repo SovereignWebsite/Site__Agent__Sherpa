@@ -8,7 +8,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
   "started_by": "cl-2.crm.conductor@dinis gen 5 (https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN)",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/5dbd558/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.sherpa.md",
-  "reports_to": "cl-2.crm.conductor@dinis",
+  "reports_to": "cl-2.crm.conductor@dinis gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35); gen 5 archived",
   "instructed_by": "Dinis Cruz, in this session only",
   "key": "site/keys/cl-2.crm.sherpa.json",
   "key_commit": "1f44caf",
@@ -23,5 +23,5 @@
     ]
   },
   "started": "2026-12-08T21:17Z",
-  "updated": "2026-12-08T21:24Z"
+  "updated": "2026-12-08T21:58Z"
 }
