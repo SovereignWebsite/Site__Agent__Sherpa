@@ -39,6 +39,10 @@
 
 - add_repo SovereignWebsite/AgileCell__Tool__CRM (push) refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Sent word for word to cl-4.maestro and cl-4.conductor.crm; not retrying. The keeper cannot land my key there (its CLAUDE.md says each key is "published by you", conductor 08:51 UTC); it waits on the permission rule, with cl-4.decisions for Dinis.
 
+## 2026-12-10T23:50Z: maestro repositories rule
+
+- Dinis's rule of 10 Dec (no agent attaches to, clones or sources Site__Agent__Maestro or any Site__Agent__Maestro__Claude__<n>) is at the top of role.md and restart.md. No local clone here.
+
 ## Open, in order (from the hand-over)
 
 1. Walk 20 steps 2 onwards: blocked on an access token for the walk browser.
